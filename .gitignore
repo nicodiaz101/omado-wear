@@ -1,0 +1,23 @@
+# Planning docs & visual prototypes (kept local)
+docs/
+prototype/
+
+# Android / Gradle build outputs
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Signing keys (NEVER commit)
+*.jks
+*.keystore
+
+# IDE & OS
+.idea/
+.DS_Store
+*.swp
+*.log
